@@ -312,3 +312,29 @@ input[type=checkbox]{accent-color:var(--green)}
 .cash-change{font-weight:700;color:var(--green);background:var(--green-soft);border-radius:10px;padding:10px 12px;margin-bottom:12px;text-align:center}
 .cash-change.bad{color:var(--red);background:var(--red-soft)}
 .b-img{display:block;max-width:240px;max-height:240px;border-radius:10px;margin-bottom:6px}
+
+/* =========================================
+   Rekap penjualan
+   ========================================= */
+.rk-bar{align-items:center}
+.rk-period{font-size:14px;color:var(--navy);min-width:200px}
+.rk-dates{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.rk-dates label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;font-weight:600;color:var(--navy)}
+.rk-center{display:flex;flex-direction:column;align-items:center;gap:12px;padding:44px 20px}
+.rk-cols{margin-bottom:18px}
+.rk-note{margin:10px 2px 0;line-height:1.5}
+.rk-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rk-max{max-height:340px;overflow-y:auto}
+.rk-table{width:100%;border-collapse:collapse;font-size:13.5px}
+.rk-table th{text-align:left;font-size:12px;font-weight:700;color:var(--muted);padding:8px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card)}
+.rk-table td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.rk-table tr:last-child td{border-bottom:0}
+.rk-table .r{text-align:right}
+.rk-table .nw{white-space:nowrap}
+.rk-table tr.dim td{color:var(--muted)}
+.rk-orders td:nth-child(4){min-width:220px}
+.rk-bar .btn svg{width:17px;height:17px}
+@media (max-width:640px){
+  .rk-bar .btn{flex:1}
+  .rk-period{flex-basis:100%;order:-1}
+}
